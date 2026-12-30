@@ -1614,13 +1614,49 @@ font-weight: 600;
 }
     
      /* =================================== END INSPIRATION HEALTHCARE TRUST =================================== */
+
+     /* ================= SOCIAL MEDIA VIDEOS CSS ================= */
+
+    .video-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 15px;
+}
+
+.video-box {
+    width: 100%;
+    text-align: center;
+}
+
+.video-box iframe {
+    width: 100%;
+    height: 500px;
+    border: none;
+    border-radius: 12px;
+}
+
+.video-button {
+    margin-top: 15px;
+}
+
+@media (max-width: 650px) {
+    .video-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+     /* ================= END SOCIAL MEDIA VIDEOS CSS ================= */
     
   </style>
 </head>
 
 <body>
 
-  <!-- ====================================================================== Navigation Bar ====================================================================== -->
+  <!-- ================= Navigation Bar ================= -->
+  
 <header class="main-header">
     <a href="#home" class="brand">
         <img src="logo1.png" alt="Physio Supriyo Logo">
@@ -1637,7 +1673,7 @@ font-weight: 600;
     </nav>
 </header>
 
-   <!-- ====================================================================== END Navigation Bar ====================================================================== -->
+   <!-- ================= END Navigation Bar ================= -->
 
 <div class="header" id="home">
 <h1>Physio Supriyo</h1>
@@ -1687,8 +1723,9 @@ DPT | Senior Physiotherapist | N.C.V.T in Physio (Govt of India) | Regd. Rehab P
       <p>Patient Reviews</p>
     </div>
   </div>
-
 </div>
+
+   <!-- ================= ABOUT ================= -->
 
 <div class="section" id="about">
   <h2>About</h2>
@@ -1697,6 +1734,8 @@ DPT | Senior Physiotherapist | N.C.V.T in Physio (Govt of India) | Regd. Rehab P
     I lead a team of experienced and renowned physiotherapists dedicated to providing high-quality treatment.
   </div>
 </div>
+
+    <!-- ================= END ABOUT ================= -->
 
    <!-- ================= professional background ================= -->
   
@@ -1781,7 +1820,7 @@ DPT | Senior Physiotherapist | N.C.V.T in Physio (Govt of India) | Regd. Rehab P
     
 <!-- ================= FREE PHYSIOTHERAPY HEALTH CAMP ================= -->
   
-  <section id="health-camp" class="section">
+<div class="section" id="health-camp">
   <h2>Free Physiotherapy Health Camp</h2>
 
   <img src="camp.jpg" alt="Free Physiotherapy Health Camp" class="camp-photo">
@@ -1818,7 +1857,7 @@ Please grab the golden opportunity. Don’t miss it.
     🏥 View All Health Camps →
   </button>
 </div>
-</section>
+</div>
 
 <!-- ================= ALL HEALTH CAMPS INTERFACE ================= -->
 
@@ -2374,6 +2413,9 @@ Please grab the golden opportunity. Don’t miss it.
     <div class="trust-main-card">
 
         <div class="trust-image-side">
+          <img src="trust-logo.jpg"
+         alt="Inspiration Healthcare Trust Logo"
+         class="trust-logo">
             <div class="trust-image-overlay">
                 <span>OUR PURPOSE</span>
                 <h3>Healing Lives.<br>Spreading Hope.</h3>
@@ -2510,50 +2552,60 @@ Real sessions, real recovery journeys
 
  <!-- ================= END PREVIOUS TREATMENTS ================= -->
 
+         <!-- ================= SOCIAL MEDIA VIDEOS ================= -->
+
    <div class="section" id="watch our videos">
   <h2>Watch Our Videos</h2>
 
-  <div class="video-container">
-    <iframe
-width="300"
-height="500"
-src="https://www.youtube.com/embed/57araDDuR1w"
-title="YouTube video player"
-frameborder="0"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-allowfullscreen>
-    </iframe>
-  </div>
+     <div class="video-container">
 
-<!-- ================= END OUR ACTIVITIES ================= -->
+    <!-- YOUTUBE VIDEO -->
+    <div class="video-box">
 
-  <div style="text-align:center; margin-top:15px;">
-    <a href="https://www.youtube.com/@physiosupriyo9539" target="_blank">
-      <button class="btn btn-red">Visit YouTube Channel</button>
-    </a>
-  </div>
+        <iframe
+            src="https://www.youtube.com/shorts/57araDDuR1w"
+            allowfullscreen>
+        </iframe>
+
+        <div class="video-button">
+            <a href="https://www.youtube.com/@physiosupriyo9539"
+               target="_blank"
+               class="btn btn-red">
+               Visit YouTube Channel
+            </a>
+        </div>
+
+    </div>
+
+    <!-- FACEBOOK VIDEO -->
+    <div class="video-box">
+
+        <iframe
+            src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F2480931418977252%2F&show_text=false&width=267&t=0"
+            allowfullscreen="true"
+            scrolling="no"
+            frameborder="0">
+        </iframe>
+
+        <div class="video-button">
+            <a href="https://www.facebook.com/share/1BKLnhtSXN/"
+               target="_blank"
+               class="btn btn-blue">
+               Visit Facebook Page
+            </a>
+        </div>
+    </div>
 </div>
 
-<div class="video-container">
-    <iframe src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F2480931418977252%2F&show_text=false&width=267&t=0"
-      width="300" height="500" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true">
-      
-    </iframe>
-</div>
+  </div>
 
-<div style="text-align:center; margin-top:15px;">
-  <a href="https://www.facebook.com/share/1BKLnhtSXN/" target="_blank">
-    <button class="btn btn-blue">Visit Facebook Page</button>
-  </a>
-</div> 
+      <!-- ================= END SOCIAL MEDIA VIDEOS ================= -->
+     
 <!-- ================= BOOK APPOINTMENT ================= -->
 
 <div class="section light" id="appointment">
-
   <div class="appointment-card">
-
     <div class="appointment-heading">
-
       <div class="appointment-icon">
         📅
       </div>
