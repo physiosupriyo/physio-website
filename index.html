@@ -1215,15 +1215,404 @@ text-decoration:none;
     font-size: 15px;
   }
 }
+     /* ========================================================= END COMMUNITY PROGRAMS MAIN SECTION ========================================================= */  
+
+    /* ========================================================= NAVIGATION SECTION ========================================================= */  
+.main-navbar {
+    width: 100%;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 5%;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+}
+
+.nav-logo {
+    font-size: 23px;
+    font-weight: 800;
+    color: #123b63;
+    white-space: nowrap;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #333333;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #00a6a6;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@media (max-width: 900px) {
+
+    .main-navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+}
     
-  /* ========================================================= END COMMUNITY PROGRAMS MAIN SECTION ========================================================= */  
+  /* ========================================================= END NAVIGATION SECTION ========================================================= */  
+
+    /* =================================== INSPIRATION HEALTHCARE TRUST =================================== */
+
+.inspiration-trust {
+padding: 90px 20px;
+background: linear-gradient(135deg, #f0f7fa, #ffffff, #eaf7f6);
+font-family: inherit;
+overflow: hidden;
+}
+
+.trust-wrapper {
+max-width: 1150px;
+margin: auto;
+}
+
+.trust-top-label {
+text-align: center;
+color: #079b9b;
+font-size: 12px;
+font-weight: 800;
+letter-spacing: 3px;
+margin-bottom: 25px;
+}
+
+.trust-top-label span {
+display: inline-block;
+width: 30px;
+height: 2px;
+background: #d3ad5b;
+vertical-align: middle;
+margin: 0 8px;
+}
+
+.trust-header {
+text-align: center;
+margin-bottom: 50px;
+}
+
+.trust-logo-icon {
+width: 75px;
+height: 75px;
+background: linear-gradient(135deg, #073b63, #08a6a6);
+color: white;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 45px;
+margin: 0 auto 20px;
+box-shadow: 0 8px 25px rgba(0, 100, 120, 0.2);
+}
+
+.trust-header h2 {
+font-size: 40px;
+color: #103b60;
+margin: 0 0 12px;
+font-weight: 800;
+}
+
+.trust-header h2 span {
+color: #079b9b;
+}
+
+.trust-header h3 {
+color: #bd9650;
+font-size: 12px;
+letter-spacing: 4px;
+margin: 15px 0;
+}
+
+.trust-header p {
+color: #62717d;
+font-size: 17px;
+}
+
+/* MAIN CARD */
+
+.trust-main-card {
+display: grid;
+grid-template-columns: 0.9fr 1.1fr;
+background: #ffffff;
+border-radius: 22px;
+overflow: hidden;
+box-shadow: 0 15px 45px rgba(15, 55, 85, 0.10);
+margin-bottom: 40px;
+}
+
+.trust-image-side {
+min-height: 450px;
+background:
+linear-gradient(
+180deg,
+rgba(5, 43, 70, 0.15),
+rgba(5, 43, 70, 0.90)
+),
+url('trust-image.jpg');
+
+background-size: cover;
+background-position: center;
+display: flex;
+align-items: flex-end;
+
+}
+
+.trust-image-overlay {
+padding: 40px;
+color: white;
+}
+
+.trust-image-overlay span {
+color: #f3d48e;
+font-size: 12px;
+letter-spacing: 3px;
+font-weight: 700;
+}
+
+.trust-image-overlay h3 {
+font-size: 36px;
+line-height: 1.25;
+margin: 15px 0;
+}
+
+.trust-image-overlay p {
+font-size: 15px;
+line-height: 1.7;
+}
+
+/* TEXT CONTENT */
+
+.trust-text-side {
+padding: 45px;
+}
+
+.trust-small-heading {
+color: #079b9b;
+font-size: 12px;
+letter-spacing: 3px;
+font-weight: 800;
+}
+
+.trust-text-side h2 {
+color: #103b60;
+font-size: 30px;
+line-height: 1.35;
+margin: 18px 0;
+}
+
+.trust-text-side p {
+color: #64727e;
+font-size: 15px;
+line-height: 1.9;
+margin-bottom: 15px;
+}
+
+/* REGISTRATION */
+
+.trust-registration-box {
+margin-top: 25px;
+padding: 20px;
+background: #eff9f9;
+border-left: 4px solid #079b9b;
+border-radius: 8px;
+}
+
+.trust-registration-box span {
+display: block;
+font-size: 10px;
+color: #079b9b;
+font-weight: 800;
+letter-spacing: 2px;
+margin-bottom: 8px;
+}
+
+.trust-registration-box strong {
+color: #526675;
+font-size: 13px;
+}
+
+.trust-registration-box h3 {
+color: #103b60;
+font-size: 21px;
+margin: 8px 0 0;
+}
+
+/* VALUES */
+
+.trust-values {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 20px;
+margin: 45px 0;
+}
+
+.trust-value-card {
+text-align: center;
+background: #ffffff;
+padding: 30px 18px;
+border-radius: 15px;
+box-shadow: 0 7px 25px rgba(0,0,0,0.05);
+transition: 0.3s ease;
+border-bottom: 3px solid transparent;
+}
+
+.trust-value-card:hover {
+transform: translateY(-8px);
+border-bottom-color: #079b9b;
+}
+
+.trust-value-card div {
+font-size: 35px;
+margin-bottom: 15px;
+}
+
+.trust-value-card h3 {
+color: #103b60;
+font-size: 19px;
+}
+
+.trust-value-card p {
+color: #71808a;
+font-size: 13px;
+line-height: 1.7;
+}
+
+/* BOTTOM SECTION */
+
+.trust-bottom {
+text-align: center;
+background: linear-gradient(135deg, #083b60, #087d83);
+padding: 50px 25px;
+border-radius: 20px;
+color: white;
+position: relative;
+overflow: hidden;
+}
+
+.trust-bottom h2 {
+font-size: 30px;
+margin-bottom: 15px;
+}
+
+.trust-bottom p {
+color: #e1f4f4;
+line-height: 1.8;
+}
+
+.trust-contact-details {
+margin-top: 25px;
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 15px;
+}
+
+.trust-contact-details span {
+padding: 12px 22px;
+background: rgba(255,255,255,0.13);
+border: 1px solid rgba(255,255,255,0.3);
+border-radius: 30px;
+font-size: 14px;
+font-weight: 600;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+.inspiration-trust {
+    padding: 60px 15px;
+}
+
+.trust-header h2 {
+    font-size: 29px;
+}
+
+.trust-main-card {
+    grid-template-columns: 1fr;
+}
+
+.trust-image-side {
+    min-height: 300px;
+}
+
+.trust-text-side {
+    padding: 28px 22px;
+}
+
+.trust-text-side h2 {
+    font-size: 25px;
+}
+
+.trust-values {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.trust-bottom h2 {
+    font-size: 24px;
+}
+}
+
+@media (max-width: 400px) {
+
+.trust-values {
+    grid-template-columns: 1fr;
+}
+}
+    
+     /* =================================== END INSPIRATION HEALTHCARE TRUST =================================== */
     
   </style>
 </head>
 
 <body>
 
-<div class="header">
+  <!-- ====================================================================== Navigation Bar ====================================================================== -->
+<nav class="main-navbar">
+
+    <div class="nav-logo">
+        Physio Supriyo
+    </div>
+
+    <ul class="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#professional-background">Professional Background</a></li>
+        <li><a href="#health-camps">Health Camps</a></li>
+        <li><a href="#community-programs">Community Programs</a></li>
+        <li><a href="#inspiration-trust">Our Trust</a></li>
+        <li><a href="#book appointment">Book Appointment</a></li>
+    </ul>
+
+</nav>
+
+<div class="header" id="home">
 <img src="logo1.png" class="corner-logo">
 <h1>Physio Supriyo</h1>
 <p>Best Physiotherapist in Newtown & Rajarhat, Kolkata</p>
@@ -1283,7 +1672,9 @@ DPT | Senior Physiotherapist | N.C.V.T in Physio (Govt of India) | Regd. Rehab P
   </div>
 </div>
 
-<div class="section light" id="professional background">
+   <!-- ================= professional background ================= -->
+  
+<div class="section light" id="professional-background">
   <h2>Professional Background</h2>
 <p class="section-subtitle">
   Expertise that drives better recovery.
@@ -1294,6 +1685,10 @@ DPT | Senior Physiotherapist | N.C.V.T in Physio (Govt of India) | Regd. Rehab P
     improved mobility, and long-term recovery for every patient.
   </p>
 </div>
+
+   <!-- ================= end professional background ================= -->
+  
+   <!-- ================= WHY CHOOSE US ================= -->
   
   <div class="section" id="why choose us">
   <h2>Why Choose Us</h2>
@@ -1307,7 +1702,8 @@ DPT | Senior Physiotherapist | N.C.V.T in Physio (Govt of India) | Regd. Rehab P
   and expert Maitland mobilization techniques help you move better, feel stronger, and live pain-free.
   </p>
   </div>
-
+   <!-- ================= END WHY CHOOSE US ================= -->
+  
  <!-- ================= PATIENT REVIEW ================= -->
 
   <div class="section" id="patient review">
@@ -1928,6 +2324,120 @@ Please grab the golden opportunity. Don’t miss it.
 </div>
 
     <!-- ========================================================= END COMMUNITY PROGRAMS MAIN SECTION ========================================================= -->
+
+    <!-- ========================================================= INSPIRATION HEALTHCARE TRUST SECTION ========================================================= -->
+    <section id="inspiration-trust" class="trust-section">
+      <div class="trust-wrapper">
+
+    <div class="trust-top-label">
+        <span></span> A MISSION OF CARE & HUMANITY <span></span>
+    </div>
+
+    <div class="trust-header">
+        <div class="trust-logo-icon">♡</div>
+
+        <h2>Inspiration <span>Healthcare Trust</span></h2>
+
+        <h3>CARE • COMPASSION • HUMANITY</h3>
+
+        <p>
+            Together, We Can Make A Difference.
+        </p>
+    </div>
+
+    <div class="trust-main-card">
+
+        <div class="trust-image-side">
+            <div class="trust-image-overlay">
+                <span>OUR PURPOSE</span>
+                <h3>Healing Lives.<br>Spreading Hope.</h3>
+                <p>
+                    Every act of kindness creates a beautiful difference.
+                </p>
+            </div>
+        </div>
+
+        <div class="trust-text-side">
+
+            <span class="trust-small-heading">WHO WE ARE</span>
+
+            <h2>Making Healthcare & Humanity Our Priority</h2>
+
+            <p>
+                Inspiration Healthcare Trust is dedicated to supporting
+                individuals and communities in need through healthcare
+                initiatives, humanitarian activities and community support.
+            </p>
+
+            <p>
+                We believe that everyone deserves care, dignity,
+                compassion and an opportunity to live a healthier
+                and happier life.
+            </p>
+
+            <p>
+                Our vision is to build a compassionate society where
+                people come together to support one another and
+                create meaningful positive change.
+            </p>
+
+            <div class="trust-registration-box">
+                <span>OFFICIALLY REGISTERED</span>
+                <strong>Registration No.</strong>
+                <h3>152300261/2026</h3>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="trust-values">
+
+        <div class="trust-value-card">
+            <div>❤️</div>
+            <h3>Care</h3>
+            <p>Putting people and their well-being first.</p>
+        </div>
+
+        <div class="trust-value-card">
+            <div>🤝</div>
+            <h3>Compassion</h3>
+            <p>Standing beside people who need support.</p>
+        </div>
+
+        <div class="trust-value-card">
+            <div>🌍</div>
+            <h3>Humanity</h3>
+            <p>Creating positive change through kindness.</p>
+        </div>
+
+        <div class="trust-value-card">
+            <div>💙</div>
+            <h3>Hope</h3>
+            <p>Inspiring a healthier and brighter tomorrow.</p>
+        </div>
+
+    </div>
+
+    <div class="trust-bottom">
+
+        <h2>Be The Reason Someone Smiles Today.</h2>
+
+        <p>
+            A little help, a little kindness and a little compassion
+            can change someone's life.
+        </p>
+
+        <div class="trust-contact-details">
+            <span>📞 7980129804</span>
+            <span>📞 7003554575</span>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
     
   <!-- ================= PREVIOUS TREATMENTS ================= -->
 
@@ -2209,9 +2719,8 @@ allowfullscreen>
     <a href="#professional background">Professional Background</a>
     <a href="#why choose us">Why Choose Us</a>
     <a href="#healthcamp">Healthcamp</a>
-    <a href="#patient review">Patient Review</a>
-    <a href="#previous treatments">Previous Treatments</a>
-    <a href="#our activities">Our Activities</a>
+    <a href="#community-programs">Community Programs</a>
+    <a href="#inspiration-trust">Our Trust</a>
     <a href="#our location">Our Location</a>
     <a href="#watch our videos">Watch Our Videos</a>
     <a href="#book appointment">Book Appointment</a>
