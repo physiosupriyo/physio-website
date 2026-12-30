@@ -1344,24 +1344,19 @@ margin-bottom: 50px;
 }
 
 .trust-logo-icon {
-    width: 220px;
-    height: 120px;
-    background: white;
-    border-radius: 10px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin: 20px auto;
-    padding: 8px;
-    overflow: hidden;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10);
+width: 75px;
+height: 75px;
+background: linear-gradient(135deg, #073b63, #08a6a6);
+color: white;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 45px;
+margin: 0 auto 20px;
+box-shadow: 0 8px 25px rgba(0, 100, 120, 0.2);
 }
 
-.trust-logo-icon img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-}
 .trust-header h2 {
 font-size: 40px;
 color: #103b60;
@@ -1411,9 +1406,24 @@ background-size: cover;
 background-position: center;
 display: flex;
 align-items: flex-end;
-
+  position: relative;
+  overflow: hidden;
 }
 
+    .trust-logo {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 250px;
+    height: 75px;
+    object-fit: contain;
+    background: white;
+    padding: 5px 10px;
+    border-radius: 8px;
+    z-index: 10;
+}
+    
 .trust-image-overlay {
 padding: 40px;
 color: white;
@@ -1671,7 +1681,7 @@ font-weight: 600;
     <nav class="main-nav">
         <a href="#about">About</a>
         <a href="#professional-background">Professional Background</a>
-        <a href="#health-camps">Health Camps</a>
+        <a href="#health-camp">Health Camps</a>
         <a href="#community-programs">Community Programs</a>
         <a href="#inspiration-trust">Our Trust</a>
         <a href="#appointment" class="appointment-btn">Book Appointment</a>
@@ -2404,10 +2414,7 @@ Please grab the golden opportunity. Don’t miss it.
     </div>
 
     <div class="trust-header">
-        <div class="trust-logo-icon">♡
-    <img src="images/inspiration-trust-logo.png"
-         alt="Inspiration Healthcare Trust Logo">
-</div>
+        <div class="trust-logo-icon">♡</div>
     </div>
 
         <h2>Inspiration <span>Healthcare Trust</span></h2>
@@ -2429,6 +2436,10 @@ Please grab the golden opportunity. Don’t miss it.
                     Every act of kindness creates a beautiful difference.
                 </p>
             </div>
+          <img src="inspiration-trust-logo.png"
+         alt="Inspiration Healthcare Trust Logo"
+         class="trust-logo">
+</div>
         </div>
 
         <div class="trust-text-side">
@@ -2569,7 +2580,7 @@ Real sessions, real recovery journeys
     <div class="video-box">
 
         <iframe
-            src="https://www.youtube.com/shorts/57araDDuR1w"
+            src="https://youtube.com/shorts/57araDDuR1w?si=irC_rPCCTl0XX15r"
             allowfullscreen>
         </iframe>
 
